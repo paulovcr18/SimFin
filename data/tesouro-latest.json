@@ -1,470 +1,470 @@
 {
   "_source": "ckan",
-  "_generatedAt": "2026-12-11T06:53:38Z",
+  "_generatedAt": "2026-12-12T06:51:37Z",
   "titulos": {
+    "Tesouro Selic 2027": {
+      "nome": "Tesouro Selic 2027",
+      "taxaCompra": 0.06,
+      "taxaVenda": 0.07,
+      "puCompra": 20487.74,
+      "puVenda": 20476.8,
+      "dataRef": "10/12/2026"
+    },
     "Tesouro Selic 2031": {
       "nome": "Tesouro Selic 2031",
       "taxaCompra": 0.12,
       "taxaVenda": 0.13,
-      "puCompra": 20378.08,
-      "puVenda": 20359.04,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Selic 2029": {
-      "nome": "Tesouro Selic 2029",
-      "taxaCompra": 0.06,
-      "taxaVenda": 0.07,
-      "puCompra": 20450.99,
-      "puVenda": 20435.99,
-      "dataRef": "09/12/2026"
+      "puCompra": 20391.15,
+      "puVenda": 20372.13,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Selic 2028": {
       "nome": "Tesouro Selic 2028",
       "taxaCompra": 0.05,
       "taxaVenda": 0.06,
-      "puCompra": 20467.43,
-      "puVenda": 20454.43,
-      "dataRef": "09/12/2026"
+      "puCompra": 20478.69,
+      "puVenda": 20465.7,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro Selic 2027": {
-      "nome": "Tesouro Selic 2027",
-      "taxaCompra": 0.07,
-      "taxaVenda": 0.08,
-      "puCompra": 20476.98,
-      "puVenda": 20466.0,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Prefixado 2027": {
-      "nome": "Tesouro Prefixado 2027",
-      "taxaCompra": 13.53,
-      "taxaVenda": 13.65,
-      "puCompra": 992.47,
-      "puVenda": 991.9,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Prefixado 2028": {
-      "nome": "Tesouro Prefixado 2028",
-      "taxaCompra": 13.7,
-      "taxaVenda": 13.82,
-      "puCompra": 873.25,
-      "puVenda": 871.83,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Prefixado 2032": {
-      "nome": "Tesouro Prefixado 2032",
-      "taxaCompra": 14.45,
-      "taxaVenda": 14.57,
-      "puCompra": 507.33,
-      "puVenda": 504.39,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Prefixado 2029": {
-      "nome": "Tesouro Prefixado 2029",
-      "taxaCompra": 13.97,
-      "taxaVenda": 14.09,
-      "puCompra": 765.88,
-      "puVenda": 763.84,
-      "dataRef": "09/12/2026"
+    "Tesouro Selic 2029": {
+      "nome": "Tesouro Selic 2029",
+      "taxaCompra": 0.06,
+      "taxaVenda": 0.07,
+      "puCompra": 20464.61,
+      "puVenda": 20449.62,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Prefixado 2031": {
       "nome": "Tesouro Prefixado 2031",
-      "taxaCompra": 14.33,
-      "taxaVenda": 14.45,
-      "puCompra": 583.1,
-      "puVenda": 580.33,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 14.28,
+      "taxaVenda": 14.4,
+      "puCompra": 584.43,
+      "puVenda": 581.66,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ com Juros Semestrais 2030": {
-      "nome": "Tesouro IPCA+ com Juros Semestrais 2030",
-      "taxaCompra": 7.31,
-      "taxaVenda": 7.43,
-      "puCompra": 4692.88,
-      "puVenda": 4673.95,
-      "dataRef": "09/12/2026"
+    "Tesouro Prefixado 2027": {
+      "nome": "Tesouro Prefixado 2027",
+      "taxaCompra": 13.52,
+      "taxaVenda": 13.64,
+      "puCompra": 992.97,
+      "puVenda": 992.41,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ com Juros Semestrais 2040": {
-      "nome": "Tesouro IPCA+ com Juros Semestrais 2040",
-      "taxaCompra": 7.23,
-      "taxaVenda": 7.35,
-      "puCompra": 4399.17,
-      "puVenda": 4353.1,
-      "dataRef": "09/12/2026"
+    "Tesouro Prefixado 2029": {
+      "nome": "Tesouro Prefixado 2029",
+      "taxaCompra": 13.86,
+      "taxaVenda": 13.98,
+      "puCompra": 767.79,
+      "puVenda": 765.75,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ com Juros Semestrais 2050": {
-      "nome": "Tesouro IPCA+ com Juros Semestrais 2050",
-      "taxaCompra": 7.21,
-      "taxaVenda": 7.33,
-      "puCompra": 4258.95,
-      "puVenda": 4200.98,
-      "dataRef": "09/12/2026"
+    "Tesouro Prefixado 2032": {
+      "nome": "Tesouro Prefixado 2032",
+      "taxaCompra": 14.41,
+      "taxaVenda": 14.53,
+      "puCompra": 508.49,
+      "puVenda": 505.55,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ com Juros Semestrais 2045": {
-      "nome": "Tesouro IPCA+ com Juros Semestrais 2045",
-      "taxaCompra": 7.19,
-      "taxaVenda": 7.31,
-      "puCompra": 4263.16,
-      "puVenda": 4210.03,
-      "dataRef": "09/12/2026"
+    "Tesouro Prefixado 2028": {
+      "nome": "Tesouro Prefixado 2028",
+      "taxaCompra": 13.63,
+      "taxaVenda": 13.75,
+      "puCompra": 874.26,
+      "puVenda": 872.85,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro IPCA+ com Juros Semestrais 2032": {
+      "nome": "Tesouro IPCA+ com Juros Semestrais 2032",
+      "taxaCompra": 7.48,
+      "taxaVenda": 7.6,
+      "puCompra": 4574.14,
+      "puVenda": 4548.14,
+      "dataRef": "10/12/2026"
     },
     "Tesouro IPCA+ com Juros Semestrais 2035": {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2035",
       "taxaCompra": 7.45,
       "taxaVenda": 7.57,
-      "puCompra": 4404.0,
-      "puVenda": 4369.98,
-      "dataRef": "09/12/2026"
+      "puCompra": 4405.76,
+      "puVenda": 4371.74,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ com Juros Semestrais 2060": {
-      "nome": "Tesouro IPCA+ com Juros Semestrais 2060",
+    "Tesouro IPCA+ com Juros Semestrais 2045": {
+      "nome": "Tesouro IPCA+ com Juros Semestrais 2045",
       "taxaCompra": 7.21,
       "taxaVenda": 7.33,
-      "puCompra": 4184.29,
-      "puVenda": 4121.3,
-      "dataRef": "09/12/2026"
+      "puCompra": 4256.17,
+      "puVenda": 4203.2,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ com Juros Semestrais 2055": {
-      "nome": "Tesouro IPCA+ com Juros Semestrais 2055",
-      "taxaCompra": 7.19,
-      "taxaVenda": 7.31,
-      "puCompra": 4157.62,
-      "puVenda": 4096.53,
-      "dataRef": "09/12/2026"
+    "Tesouro IPCA+ com Juros Semestrais 2050": {
+      "nome": "Tesouro IPCA+ com Juros Semestrais 2050",
+      "taxaCompra": 7.23,
+      "taxaVenda": 7.35,
+      "puCompra": 4251.14,
+      "puVenda": 4193.36,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ com Juros Semestrais 2032": {
-      "nome": "Tesouro IPCA+ com Juros Semestrais 2032",
-      "taxaCompra": 7.44,
-      "taxaVenda": 7.56,
-      "puCompra": 4580.4,
-      "puVenda": 4554.34,
-      "dataRef": "09/12/2026"
+    "Tesouro IPCA+ com Juros Semestrais 2040": {
+      "nome": "Tesouro IPCA+ com Juros Semestrais 2040",
+      "taxaCompra": 7.26,
+      "taxaVenda": 7.38,
+      "puCompra": 4389.74,
+      "puVenda": 4343.83,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro IPCA+ com Juros Semestrais 2030": {
+      "nome": "Tesouro IPCA+ com Juros Semestrais 2030",
+      "taxaCompra": 7.34,
+      "taxaVenda": 7.46,
+      "puCompra": 4690.45,
+      "puVenda": 4671.55,
+      "dataRef": "10/12/2026"
     },
     "Tesouro IPCA+ com Juros Semestrais 2037": {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2037",
-      "taxaCompra": 7.31,
-      "taxaVenda": 7.43,
-      "puCompra": 4382.37,
-      "puVenda": 4343.1,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 7.35,
+      "taxaVenda": 7.47,
+      "puCompra": 4371.53,
+      "puVenda": 4332.41,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ 2032": {
-      "nome": "Tesouro IPCA+ 2032",
-      "taxaCompra": 7.48,
-      "taxaVenda": 7.6,
-      "puCompra": 3185.06,
-      "puVenda": 3163.77,
-      "dataRef": "09/12/2026"
+    "Tesouro IPCA+ com Juros Semestrais 2055": {
+      "nome": "Tesouro IPCA+ com Juros Semestrais 2055",
+      "taxaCompra": 7.2,
+      "taxaVenda": 7.32,
+      "puCompra": 4154.23,
+      "puVenda": 4093.24,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro IPCA+ 2050": {
-      "nome": "Tesouro IPCA+ 2050",
-      "taxaCompra": 7.18,
-      "taxaVenda": 7.3,
-      "puCompra": 936.24,
-      "puVenda": 911.55,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro IPCA+ 2029": {
-      "nome": "Tesouro IPCA+ 2029",
-      "taxaCompra": 7.19,
-      "taxaVenda": 7.31,
-      "puCompra": 4051.59,
-      "puVenda": 4039.13,
-      "dataRef": "09/12/2026"
+    "Tesouro IPCA+ com Juros Semestrais 2060": {
+      "nome": "Tesouro IPCA+ com Juros Semestrais 2060",
+      "taxaCompra": 7.22,
+      "taxaVenda": 7.34,
+      "puCompra": 4180.74,
+      "puVenda": 4117.89,
+      "dataRef": "10/12/2026"
     },
     "Tesouro IPCA+ 2040": {
       "nome": "Tesouro IPCA+ 2040",
-      "taxaCompra": 7.18,
-      "taxaVenda": 7.3,
-      "puCompra": 1863.7,
-      "puVenda": 1834.83,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 7.21,
+      "taxaVenda": 7.33,
+      "puCompra": 1857.34,
+      "puVenda": 1828.58,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro IPCA+ 2032": {
+      "nome": "Tesouro IPCA+ 2032",
+      "taxaCompra": 7.53,
+      "taxaVenda": 7.65,
+      "puCompra": 3177.98,
+      "puVenda": 3156.76,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro IPCA+ 2045": {
+      "nome": "Tesouro IPCA+ 2045",
+      "taxaCompra": 7.15,
+      "taxaVenda": 7.27,
+      "puCompra": 1351.84,
+      "puVenda": 1323.9,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro IPCA+ 2029": {
+      "nome": "Tesouro IPCA+ 2029",
+      "taxaCompra": 7.15,
+      "taxaVenda": 7.27,
+      "puCompra": 4056.79,
+      "puVenda": 4044.34,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro IPCA+ 2050": {
+      "nome": "Tesouro IPCA+ 2050",
+      "taxaCompra": 7.19,
+      "taxaVenda": 7.31,
+      "puCompra": 934.55,
+      "puVenda": 909.91,
+      "dataRef": "10/12/2026"
     },
     "Tesouro IPCA+ 2035": {
       "nome": "Tesouro IPCA+ 2035",
       "taxaCompra": 7.48,
       "taxaVenda": 7.6,
-      "puCompra": 2617.2,
-      "puVenda": 2591.82,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro IPCA+ 2045": {
-      "nome": "Tesouro IPCA+ 2045",
-      "taxaCompra": 7.13,
-      "taxaVenda": 7.25,
-      "puCompra": 1355.94,
-      "puVenda": 1327.9,
-      "dataRef": "09/12/2026"
+      "puCompra": 2618.24,
+      "puVenda": 2592.87,
+      "dataRef": "10/12/2026"
     },
     "Tesouro IGPM+ com Juros Semestrais 2031": {
       "nome": "Tesouro IGPM+ com Juros Semestrais 2031",
-      "taxaCompra": 7.6,
-      "taxaVenda": 7.72,
-      "puCompra": 8226.17,
-      "puVenda": 8192.81,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 7.61,
+      "taxaVenda": 7.73,
+      "puCompra": 8237.52,
+      "puVenda": 8203.15,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Prefixado com Juros Semestrais 2029": {
       "nome": "Tesouro Prefixado com Juros Semestrais 2029",
-      "taxaCompra": 13.84,
-      "taxaVenda": 13.96,
-      "puCompra": 981.54,
-      "puVenda": 979.16,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 13.74,
+      "taxaVenda": 13.86,
+      "puCompra": 983.6,
+      "puVenda": 981.23,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Prefixado com Juros Semestrais 2035": {
       "nome": "Tesouro Prefixado com Juros Semestrais 2035",
       "taxaCompra": 14.56,
       "taxaVenda": 14.68,
-      "puCompra": 843.25,
-      "puVenda": 838.26,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Prefixado com Juros Semestrais 2027": {
-      "nome": "Tesouro Prefixado com Juros Semestrais 2027",
-      "taxaCompra": 13.6,
-      "taxaVenda": 13.72,
-      "puCompra": 1040.87,
-      "puVenda": 1040.28,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Prefixado com Juros Semestrais 2033": {
-      "nome": "Tesouro Prefixado com Juros Semestrais 2033",
-      "taxaCompra": 14.51,
-      "taxaVenda": 14.63,
-      "puCompra": 875.98,
-      "puVenda": 871.56,
-      "dataRef": "09/12/2026"
+      "puCompra": 843.7,
+      "puVenda": 838.72,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Prefixado com Juros Semestrais 2031": {
       "nome": "Tesouro Prefixado com Juros Semestrais 2031",
-      "taxaCompra": 14.32,
-      "taxaVenda": 14.44,
-      "puCompra": 922.58,
-      "puVenda": 918.98,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 14.26,
+      "taxaVenda": 14.38,
+      "puCompra": 924.63,
+      "puVenda": 921.02,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Prefixado com Juros Semestrais 2027": {
+      "nome": "Tesouro Prefixado com Juros Semestrais 2027",
+      "taxaCompra": 13.61,
+      "taxaVenda": 13.73,
+      "puCompra": 1041.4,
+      "puVenda": 1040.8,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Prefixado com Juros Semestrais 2037": {
       "nome": "Tesouro Prefixado com Juros Semestrais 2037",
-      "taxaCompra": 14.5,
-      "taxaVenda": 14.62,
-      "puCompra": 821.57,
-      "puVenda": 816.19,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 14.53,
+      "taxaVenda": 14.65,
+      "puCompra": 820.78,
+      "puVenda": 815.4,
+      "dataRef": "10/12/2026"
     },
-    "Tesouro Renda+ Aposentadoria Extra 2074": {
-      "nome": "Tesouro Renda+ Aposentadoria Extra 2074",
-      "taxaCompra": 7.19,
-      "taxaVenda": 7.31,
-      "puCompra": 374.54,
-      "puVenda": 359.78,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Renda+ Aposentadoria Extra 2084": {
-      "nome": "Tesouro Renda+ Aposentadoria Extra 2084",
-      "taxaCompra": 7.2,
-      "taxaVenda": 7.32,
-      "puCompra": 187.02,
-      "puVenda": 177.67,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Renda+ Aposentadoria Extra 2059": {
-      "nome": "Tesouro Renda+ Aposentadoria Extra 2059",
-      "taxaCompra": 7.16,
-      "taxaVenda": 7.28,
-      "puCompra": 1060.57,
-      "puVenda": 1035.89,
-      "dataRef": "09/12/2026"
+    "Tesouro Prefixado com Juros Semestrais 2033": {
+      "nome": "Tesouro Prefixado com Juros Semestrais 2033",
+      "taxaCompra": 14.49,
+      "taxaVenda": 14.61,
+      "puCompra": 877.11,
+      "puVenda": 872.69,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Renda+ Aposentadoria Extra 2054": {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2054",
-      "taxaCompra": 7.2,
-      "taxaVenda": 7.32,
-      "puCompra": 1486.86,
-      "puVenda": 1460.39,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 7.22,
+      "taxaVenda": 7.34,
+      "puCompra": 1483.09,
+      "puVenda": 1456.7,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Renda+ Aposentadoria Extra 2074": {
+      "nome": "Tesouro Renda+ Aposentadoria Extra 2074",
+      "taxaCompra": 7.18,
+      "taxaVenda": 7.3,
+      "puCompra": 375.93,
+      "puVenda": 361.11,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Renda+ Aposentadoria Extra 2059": {
+      "nome": "Tesouro Renda+ Aposentadoria Extra 2059",
+      "taxaCompra": 7.17,
+      "taxaVenda": 7.29,
+      "puCompra": 1058.93,
+      "puVenda": 1034.3,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Renda+ Aposentadoria Extra 2084": {
+      "nome": "Tesouro Renda+ Aposentadoria Extra 2084",
+      "taxaCompra": 7.19,
+      "taxaVenda": 7.31,
+      "puCompra": 187.89,
+      "puVenda": 178.49,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Renda+ Aposentadoria Extra 2049": {
+      "nome": "Tesouro Renda+ Aposentadoria Extra 2049",
+      "taxaCompra": 7.28,
+      "taxaVenda": 7.4,
+      "puCompra": 2084.6,
+      "puVenda": 2058.98,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Renda+ Aposentadoria Extra 2079": {
+      "nome": "Tesouro Renda+ Aposentadoria Extra 2079",
+      "taxaCompra": 7.19,
+      "taxaVenda": 7.31,
+      "puCompra": 265.32,
+      "puVenda": 253.45,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Renda+ Aposentadoria Extra 2064": {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2064",
       "taxaCompra": 7.17,
       "taxaVenda": 7.29,
-      "puCompra": 750.43,
-      "puVenda": 728.91,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Renda+ Aposentadoria Extra 2049": {
-      "nome": "Tesouro Renda+ Aposentadoria Extra 2049",
-      "taxaCompra": 7.26,
-      "taxaVenda": 7.38,
-      "puCompra": 2087.96,
-      "puVenda": 2062.27,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Renda+ Aposentadoria Extra 2079": {
-      "nome": "Tesouro Renda+ Aposentadoria Extra 2079",
-      "taxaCompra": 7.2,
-      "taxaVenda": 7.32,
-      "puCompra": 264.21,
-      "puVenda": 252.39,
-      "dataRef": "09/12/2026"
+      "puCompra": 750.72,
+      "puVenda": 729.19,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Renda+ Aposentadoria Extra 2069": {
       "nome": "Tesouro Renda+ Aposentadoria Extra 2069",
-      "taxaCompra": 7.18,
-      "taxaVenda": 7.3,
-      "puCompra": 530.41,
-      "puVenda": 512.34,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2030": {
-      "nome": "Tesouro Educa+ 2030",
-      "taxaCompra": 7.02,
-      "taxaVenda": 7.14,
-      "puCompra": 3424.78,
-      "puVenda": 3416.17,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2036": {
-      "nome": "Tesouro Educa+ 2036",
-      "taxaCompra": 7.45,
-      "taxaVenda": 7.57,
-      "puCompra": 2805.46,
-      "puVenda": 2781.38,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2037": {
-      "nome": "Tesouro Educa+ 2037",
-      "taxaCompra": 7.41,
-      "taxaVenda": 7.53,
-      "puCompra": 2620.24,
-      "puVenda": 2594.87,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2031": {
-      "nome": "Tesouro Educa+ 2031",
-      "taxaCompra": 7.15,
-      "taxaVenda": 7.27,
-      "puCompra": 4038.01,
-      "puVenda": 4025.64,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2042": {
-      "nome": "Tesouro Educa+ 2042",
-      "taxaCompra": 7.2,
-      "taxaVenda": 7.32,
-      "puCompra": 1885.48,
-      "puVenda": 1856.84,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2039": {
-      "nome": "Tesouro Educa+ 2039",
-      "taxaCompra": 7.31,
-      "taxaVenda": 7.43,
-      "puCompra": 2295.94,
-      "puVenda": 2268.66,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2035": {
-      "nome": "Tesouro Educa+ 2035",
-      "taxaCompra": 7.47,
-      "taxaVenda": 7.59,
-      "puCompra": 3009.77,
-      "puVenda": 2987.27,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2032": {
-      "nome": "Tesouro Educa+ 2032",
-      "taxaCompra": 7.33,
-      "taxaVenda": 7.45,
-      "puCompra": 3748.7,
-      "puVenda": 3733.08,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2033": {
-      "nome": "Tesouro Educa+ 2033",
-      "taxaCompra": 7.41,
-      "taxaVenda": 7.53,
-      "puCompra": 3482.8,
-      "puVenda": 3464.44,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2045": {
-      "nome": "Tesouro Educa+ 2045",
-      "taxaCompra": 7.15,
-      "taxaVenda": 7.27,
-      "puCompra": 1543.69,
-      "puVenda": 1515.17,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2040": {
-      "nome": "Tesouro Educa+ 2040",
-      "taxaCompra": 7.26,
-      "taxaVenda": 7.38,
-      "puCompra": 2151.65,
-      "puVenda": 2123.71,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2046": {
-      "nome": "Tesouro Educa+ 2046",
-      "taxaCompra": 7.14,
-      "taxaVenda": 7.26,
-      "puCompra": 1443.67,
-      "puVenda": 1415.42,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2044": {
-      "nome": "Tesouro Educa+ 2044",
-      "taxaCompra": 7.16,
-      "taxaVenda": 7.28,
-      "puCompra": 1651.05,
-      "puVenda": 1622.35,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2034": {
-      "nome": "Tesouro Educa+ 2034",
-      "taxaCompra": 7.45,
-      "taxaVenda": 7.57,
-      "puCompra": 3236.86,
-      "puVenda": 3216.23,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2047": {
-      "nome": "Tesouro Educa+ 2047",
-      "taxaCompra": 7.14,
-      "taxaVenda": 7.26,
-      "puCompra": 1348.19,
-      "puVenda": 1320.34,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2041": {
-      "nome": "Tesouro Educa+ 2041",
-      "taxaCompra": 7.22,
-      "taxaVenda": 7.34,
-      "puCompra": 2015.92,
-      "puVenda": 1987.52,
-      "dataRef": "09/12/2026"
-    },
-    "Tesouro Educa+ 2048": {
-      "nome": "Tesouro Educa+ 2048",
-      "taxaCompra": 7.15,
-      "taxaVenda": 7.27,
-      "puCompra": 1256.76,
-      "puVenda": 1229.43,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 7.17,
+      "taxaVenda": 7.29,
+      "puCompra": 532.13,
+      "puVenda": 514.01,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Educa+ 2043": {
       "nome": "Tesouro Educa+ 2043",
-      "taxaCompra": 7.18,
-      "taxaVenda": 7.3,
-      "puCompra": 1763.98,
-      "puVenda": 1735.25,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 7.2,
+      "taxaVenda": 7.32,
+      "puCompra": 1759.96,
+      "puVenda": 1731.31,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2047": {
+      "nome": "Tesouro Educa+ 2047",
+      "taxaCompra": 7.16,
+      "taxaVenda": 7.28,
+      "puCompra": 1344.12,
+      "puVenda": 1316.36,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2037": {
+      "nome": "Tesouro Educa+ 2037",
+      "taxaCompra": 7.43,
+      "taxaVenda": 7.55,
+      "puCompra": 2617.21,
+      "puVenda": 2591.88,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2039": {
+      "nome": "Tesouro Educa+ 2039",
+      "taxaCompra": 7.34,
+      "taxaVenda": 7.46,
+      "puCompra": 2290.21,
+      "puVenda": 2263.02,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2036": {
+      "nome": "Tesouro Educa+ 2036",
+      "taxaCompra": 7.47,
+      "taxaVenda": 7.59,
+      "puCompra": 2802.73,
+      "puVenda": 2778.7,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2030": {
+      "nome": "Tesouro Educa+ 2030",
+      "taxaCompra": 7.03,
+      "taxaVenda": 7.15,
+      "puCompra": 3425.48,
+      "puVenda": 3416.88,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2041": {
+      "nome": "Tesouro Educa+ 2041",
+      "taxaCompra": 7.26,
+      "taxaVenda": 7.38,
+      "puCompra": 2007.45,
+      "puVenda": 1979.19,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2035": {
+      "nome": "Tesouro Educa+ 2035",
+      "taxaCompra": 7.49,
+      "taxaVenda": 7.61,
+      "puCompra": 3007.41,
+      "puVenda": 2984.94,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2034": {
+      "nome": "Tesouro Educa+ 2034",
+      "taxaCompra": 7.48,
+      "taxaVenda": 7.6,
+      "puCompra": 3233.3,
+      "puVenda": 3212.71,
+      "dataRef": "10/12/2026"
     },
     "Tesouro Educa+ 2038": {
       "nome": "Tesouro Educa+ 2038",
-      "taxaCompra": 7.37,
-      "taxaVenda": 7.49,
-      "puCompra": 2449.49,
-      "puVenda": 2423.08,
-      "dataRef": "09/12/2026"
+      "taxaCompra": 7.39,
+      "taxaVenda": 7.51,
+      "puCompra": 2446.2,
+      "puVenda": 2419.84,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2032": {
+      "nome": "Tesouro Educa+ 2032",
+      "taxaCompra": 7.36,
+      "taxaVenda": 7.48,
+      "puCompra": 3746.64,
+      "puVenda": 3731.04,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2033": {
+      "nome": "Tesouro Educa+ 2033",
+      "taxaCompra": 7.44,
+      "taxaVenda": 7.56,
+      "puCompra": 3479.93,
+      "puVenda": 3461.61,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2045": {
+      "nome": "Tesouro Educa+ 2045",
+      "taxaCompra": 7.17,
+      "taxaVenda": 7.29,
+      "puCompra": 1539.6,
+      "puVenda": 1511.16,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2048": {
+      "nome": "Tesouro Educa+ 2048",
+      "taxaCompra": 7.16,
+      "taxaVenda": 7.28,
+      "puCompra": 1254.99,
+      "puVenda": 1227.71,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2044": {
+      "nome": "Tesouro Educa+ 2044",
+      "taxaCompra": 7.18,
+      "taxaVenda": 7.3,
+      "puCompra": 1646.98,
+      "puVenda": 1618.36,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2042": {
+      "nome": "Tesouro Educa+ 2042",
+      "taxaCompra": 7.23,
+      "taxaVenda": 7.35,
+      "puCompra": 1879.19,
+      "puVenda": 1850.67,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2046": {
+      "nome": "Tesouro Educa+ 2046",
+      "taxaCompra": 7.16,
+      "taxaVenda": 7.28,
+      "puCompra": 1439.58,
+      "puVenda": 1411.41,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2040": {
+      "nome": "Tesouro Educa+ 2040",
+      "taxaCompra": 7.3,
+      "taxaVenda": 7.42,
+      "puCompra": 2143.42,
+      "puVenda": 2115.6,
+      "dataRef": "10/12/2026"
+    },
+    "Tesouro Educa+ 2031": {
+      "nome": "Tesouro Educa+ 2031",
+      "taxaCompra": 7.17,
+      "taxaVenda": 7.29,
+      "puCompra": 4037.77,
+      "puVenda": 4025.42,
+      "dataRef": "10/12/2026"
     },
     "Tesouro IPCA+ com Juros Semestrais 2026": {
       "nome": "Tesouro IPCA+ com Juros Semestrais 2026",
